@@ -1,0 +1,50 @@
+/* DEFAULT DARK THEME */
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* DARK MODE */
+body[data-theme="dark"] {
+  background: #0f172a;
+  color: white;
+}
+
+/* LIGHT MODE */
+body[data-theme="light"] {
+  background: #f4f6fb;
+  color: #111;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  backdrop-filter: blur(12px);
+}
+
+/* BUTTON */
+.theme-toggle {
+  margin-left: 15px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* CARD EXAMPLE */
+.country-card {
+  background: rgba(255,255,255,0.08);
+  padding: 15px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+body[data-theme="light"] .country-card {
+  background: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
